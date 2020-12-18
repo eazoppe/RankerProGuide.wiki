@@ -2,9 +2,9 @@
 
 ## **General**
 [Home](https://github.com/eazoppe/RankerProGuide/wiki)
-
+***
 [Information](https://github.com/eazoppe/RankerProGuide/wiki)
-
+***
 [Setup](https://github.com/eazoppe/RankerProGuide/wiki/Setup)
 
 ## **Commands**
