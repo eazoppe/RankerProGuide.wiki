@@ -1,14 +1,14 @@
 # RankerPro Guide Help
 
-**General**
+## **General**
 [Home](https://github.com/eazoppe/RankerProGuide/wiki)
 [Information](https://github.com/eazoppe/RankerProGuide/wiki)
 [Setup](https://github.com/eazoppe/RankerProGuide/wiki/Setup)
 
-**Commands**
+## **Commands**
 [Setup](https://github.com/eazoppe/RankerProGuide/wiki/Setup)
 
-**Social Media**
+## **Social Media**
 [Discord](https://discord.gg/Z7zJgVK)
 [Twitter](https://twitter.com/eazoppe2)
 [Twitch](https://twitch.tv/eazoppe)
