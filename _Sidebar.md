@@ -1,4 +1,4 @@
-# RankerPro Guide Help
+# RankerPro Help Guide
 
 ## **General**
 [Home](https://github.com/eazoppe/RankerProGuide/wiki)
