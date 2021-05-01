@@ -9,6 +9,6 @@ The Add command is used to add a certain about of experience to a certain user o
 * `Username1, Username2, Username3, etc.` = Roblox Username's of all the Users you are adding experience to.
 ***
 ### Infomation
-* **Permission Required:** _Officer_
+* **Default Permission Required:** _Officer_
 * **Included in Audit Logs:** _Yes_
 * **Require Setup:** _Yes_
