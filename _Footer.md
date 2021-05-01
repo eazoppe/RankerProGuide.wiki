@@ -1,1 +1,1 @@
-RankerPro | Automated Promotions | Last Updated: December 17th
+RankerPro | Automated Promotions | Last Updated: May 1st
