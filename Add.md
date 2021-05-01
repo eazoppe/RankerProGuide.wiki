@@ -4,7 +4,7 @@ The Add command is used to add a certain about of experience to a certain user o
 ### Usage
 `r!add [#] [Username1, Username2, Username3, etc.]`
 ***
-### Arugments
+### Arguments
 * `#` = Amount of experience that you are adding to the user(s).
 * `Username1, Username2, Username3, etc.` = Roblox Username's of all the Users you are adding experience to.
 ***
