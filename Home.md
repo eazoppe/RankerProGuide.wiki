@@ -1,4 +1,1 @@
-Welcome to the RankerProGuide wiki!
-
-***
-The RankerProGuide Wiki is currently not ready yet.
+Shutdown. Moved here: https://forum.rankerprobot.com/
